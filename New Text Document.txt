@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آموزش V-REP | آموزش رباتیک | احسان – کارشناس ارشد هوش مصنوعی</title>
+
+    <meta name="description" content="آموزش V-REP، آموزش ساخت ربات، برنامه‌نویسی رباتیک و شبیه‌سازی ربات‌ها توسط احسان کارشناس ارشد هوش مصنوعی و رباتیک. آموزش گام به گام، پروژه محور و قابل فهم برای همه.">
+
+    <meta name="keywords" content="آموزش V-REP, آموزش رباتیک, ساخت ربات, شبیه سازی ربات, آموزش ربات VREP, آموزش رباتیک با پایتون, احسان هوش مصنوعی">
+
+    <style>
+        body {
+            font-family: Vazirmatn, sans-serif;
+            margin: 0;
+            background: #f5f7fa;
+            line-height: 1.9;
+        }
+        header {
+            background: linear-gradient(135deg, #005bea, #00c6fb);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        section {
+            padding: 20px;
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            margin-top: -30px;
+            position: relative;
+        }
+        h2 {
+            color: #005bea;
+            font-size: 24px;
+            margin-top: 20px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 22px;
+            background: #005bea;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            margin-top: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            font-size: 14px;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>آموزش V-REP و رباتیک</h1>
+    <p>با تدریس احسان – کارشناس ارشد هوش مصنوعی و رباتیک</p>
+</header>
+
+<section>
+    <h2>👋 معرفی مدرس</h2>
+    <p>
+        من احسان، کارشناس ارشد هوش مصنوعی و رباتیک هستم.   
+        چندین سال در زمینه شبیه‌سازی ربات‌ها، برنامه‌نویسی رباتیک، سیستم‌های هوشمند و نرم‌افزارهای شبیه‌سازی مانند V-REP (که امروزه به CoppeliaSim تغییر نام داده است) فعالیت می‌کنم.
+    </p>
+
+    <h2>🤖 آموزش V-REP چیست؟</h2>
+    <p>
+        V-REP یا CoppeliaSim یکی از قدرتمندترین نرم‌افزارهای شبیه‌سازی رباتیک است که برای ساخت، کنترل و تست انواع ربات‌ها استفاده می‌شود.
+        در این دوره یاد می‌گیرید:
+    </p>
+    <ul>
+        <li>ساخت ربات در محیط V-REP</li>
+        <li>اتصال سنسورها و موتور‌ها</li>
+        <li>برنامه‌نویسی ربات با پایتون و Lua</li>
+        <li>شبیه‌سازی کامل رفتار ربات</li>
+    </ul>
+
+    <h2>🎯 چرا این آموزش؟</h2>
+    <ul>
+        <li>توضیحات ساده و قابل فهم</li>
+        <li>آموزش کاملاً پروژه محور</li>
+        <li>پشتیبانی و پاسخگویی مستقیم مدرس</li>
+        <li>مناسب برای دانشجویان، پژوهشگران و علاقه‌مندان رباتیک</li>
+    </ul>
+
+    <h2>📞 راه ارتباطی</h2>
+    <p>برای مشاوره، کلاس خصوصی یا پروژه‌های رباتیک می‌توانید پیام دهید:</p>
+    <a class="btn" href="https://t.me/" target="_blank">تلگرام</a>
+</section>
+
+<footer>
+    © 2025 – احسان | آموزش V-REP و رباتیک | سئو شده برای گوگل
+</footer>
+
+</body>
+</html>
